@@ -11728,7 +11728,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "라일라이의 수정홀",
       "라바돈의 죽음모자"
     ],
@@ -11766,7 +11766,7 @@
     "keystoneRune": "여진",
     "runeTree": "결의 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "공허의 광휘",
+      "공허한 광휘",
       "존야의 모래시계",
       "워모그의 갑옷"
     ],
@@ -11785,7 +11785,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -11858,7 +11858,7 @@
   {
     "enemyId": "aurora",
     "counterId": "teemo",
-    "keystoneRune": "핵심 룬 이름",
+    "keystoneRune": "정복자",
     "runeTree": "정밀 · 결의 (뼈 방패 / 과잉성장)",
     "coreItems": [
       "내셔의 이빨",
@@ -11953,8 +11953,8 @@
   {
     "enemyId": "brand",
     "counterId": "maokai",
-    "keystoneRune": "난입",
-    "runeTree": "난폭함 · 마법 (마법의 신발 / 우주적 통찰력)",
+    "keystoneRune": "정복자",
+    "runeTree": "정밀 · 마법 (마법의 신발 / 우주적 통찰력)",
     "coreItems": [
       "리안드리의 고통",
       "강철의 솔라리 펜던트",
@@ -12162,7 +12162,7 @@
   {
     "enemyId": "diana",
     "counterId": "taliyah",
-    "keystoneRune": "난입",
+    "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
       "모렐로노미콘",
@@ -12203,7 +12203,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -12257,7 +12257,7 @@
   {
     "enemyId": "elise",
     "counterId": "braum",
-    "keystoneRune": "결의",
+    "keystoneRune": "수호자",
     "runeTree": "결의 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
       "강철의 솔라리 펜던트",
@@ -12412,7 +12412,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "지평선의 초점",
       "그림자불꽃"
     ],
@@ -12466,8 +12466,8 @@
   {
     "enemyId": "gragas",
     "counterId": "quinn",
-    "keystoneRune": "난입",
-    "runeTree": "마법 · 정밀 (침착 / 민첩함)",
+    "keystoneRune": "신비로운 유성",
+    "runeTree": "마법 · 정밀 (침착 / 전설: 민첩함)",
     "coreItems": [
       "요우무의 유령검",
       "징수의 총",
@@ -12656,7 +12656,7 @@
   {
     "enemyId": "heimerdinger",
     "counterId": "gragas",
-    "keystoneRune": "난입",
+    "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
       "영겁의 지팡이",
@@ -12694,8 +12694,8 @@
   {
     "enemyId": "heimerdinger",
     "counterId": "maokai",
-    "keystoneRune": "난입",
-    "runeTree": "난폭함 · 마법 (마법의 신발 / 우주적 통찰력)",
+    "keystoneRune": "정복자",
+    "runeTree": "정밀 · 마법 (마법의 신발 / 우주적 통찰력)",
     "coreItems": [
       "리안드리의 고통",
       "강철의 솔라리 펜던트",
@@ -12789,7 +12789,7 @@
   {
     "enemyId": "hwei",
     "counterId": "varus",
-    "keystoneRune": "정밀",
+    "keystoneRune": "치명적 속도",
     "runeTree": "정밀 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
       "몰락한 왕의 검",
@@ -12811,7 +12811,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -12827,7 +12827,7 @@
   {
     "enemyId": "ivern",
     "counterId": "fiddlesticks",
-    "keystoneRune": "비열한 한 방",
+    "keystoneRune": "감전",
     "runeTree": "지배 · 영감 (궁극의 사냥꾼 / 비열한 한 방)",
     "coreItems": [
       "악의",
@@ -12944,7 +12944,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -13001,7 +13001,7 @@
     "keystoneRune": "여진",
     "runeTree": "결의 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "공허의 광휘",
+      "공허한 광휘",
       "존야의 모래시계",
       "워모그의 갑옷"
     ],
@@ -13134,7 +13134,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -13153,7 +13153,7 @@
     "keystoneRune": "여진",
     "runeTree": "결의 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "공허의 광휘",
+      "공허한 광휘",
       "존야의 모래시계",
       "워모그의 갑옷"
     ],
@@ -13343,7 +13343,7 @@
     "keystoneRune": "여진",
     "runeTree": "결의 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "공허의 광휘",
+      "공허한 광휘",
       "존야의 모래시계",
       "워모그의 갑옷"
     ],
@@ -13419,7 +13419,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "지평선의 초점",
       "그림자불꽃"
     ],
@@ -13438,7 +13438,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -13514,7 +13514,7 @@
     "keystoneRune": "감전",
     "runeTree": "지배 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "존야의 모래시계",
       "모렐로노미콘"
     ],
@@ -13609,7 +13609,7 @@
     "keystoneRune": "감전",
     "runeTree": "지배 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -13628,7 +13628,7 @@
     "keystoneRune": "여진",
     "runeTree": "결의 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "공허의 광휘",
+      "공허한 광휘",
       "존야의 모래시계",
       "워모그의 갑옷"
     ],
@@ -13758,7 +13758,7 @@
   {
     "enemyId": "pantheon",
     "counterId": "kindred",
-    "keystoneRune": "정밀",
+    "keystoneRune": "집중 공격",
     "runeTree": "정밀 · 지배 (돌발 일격 / 보물 사냥꾼)",
     "coreItems": [
       "칠흑의 양날 도끼",
@@ -13891,7 +13891,7 @@
   {
     "enemyId": "poppy",
     "counterId": "senna",
-    "keystoneRune": "정밀",
+    "keystoneRune": "기민한 발놀림",
     "runeTree": "정밀 · 영감 (마법의 신발 / 쾌속 접근)",
     "coreItems": [
       "칠흑의 양날 도끼",
@@ -13929,7 +13929,7 @@
   {
     "enemyId": "poppy",
     "counterId": "kennen",
-    "keystoneRune": "난입",
+    "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 결의 (뼈 방패 / 과잉성장)",
     "coreItems": [
       "마법공학 로켓 벨트",
@@ -13986,7 +13986,7 @@
   {
     "enemyId": "qiyana",
     "counterId": "taliyah",
-    "keystoneRune": "난입",
+    "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
       "모렐로노미콘",
@@ -14005,7 +14005,7 @@
   {
     "enemyId": "quinn",
     "counterId": "kennen",
-    "keystoneRune": "난입",
+    "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 결의 (뼈 방패 / 과잉성장)",
     "coreItems": [
       "마법공학 로켓 벨트",
@@ -14141,7 +14141,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -14214,7 +14214,7 @@
   {
     "enemyId": "senna",
     "counterId": "ezreal",
-    "keystoneRune": "정밀",
+    "keystoneRune": "집중 공격",
     "runeTree": "정밀 · 영감 (마법의 신발 / 비스킷 배달)",
     "coreItems": [
       "강철의 솔라리 펜던트",
@@ -14252,7 +14252,7 @@
   {
     "enemyId": "seraphine",
     "counterId": "ezreal",
-    "keystoneRune": "정밀",
+    "keystoneRune": "집중 공격",
     "runeTree": "정밀 · 영감 (마법의 신발 / 비스킷 배달)",
     "coreItems": [
       "강철의 솔라리 펜던트",
@@ -14424,7 +14424,7 @@
   {
     "enemyId": "shen",
     "counterId": "braum",
-    "keystoneRune": "결의",
+    "keystoneRune": "수호자",
     "runeTree": "결의 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
       "강철의 솔라리 펜던트",
@@ -14447,7 +14447,7 @@
     "runeTree": "정밀 · 결의 (재생의 바람 / 소생)",
     "coreItems": [
       "갈라진 하늘",
-      "창공의 벼락",
+      "벼락폭풍검",
       "스테락의 도전"
     ],
     "boots": "판금 장화",
@@ -14481,7 +14481,7 @@
   {
     "enemyId": "smolder",
     "counterId": "twitch",
-    "keystoneRune": "정밀",
+    "keystoneRune": "치명적 속도",
     "runeTree": "정밀 · 지배 (돌발 일격 / 보물 사냥꾼)",
     "coreItems": [
       "몰락한 왕의 검",
@@ -14500,7 +14500,7 @@
   {
     "enemyId": "smolder",
     "counterId": "varus",
-    "keystoneRune": "정밀",
+    "keystoneRune": "치명적 속도",
     "runeTree": "정밀 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
       "몰락한 왕의 검",
@@ -14538,7 +14538,7 @@
   {
     "enemyId": "swain",
     "counterId": "senna",
-    "keystoneRune": "정밀",
+    "keystoneRune": "기민한 발놀림",
     "runeTree": "정밀 · 영감 (마법의 신발 / 쾌속 접근)",
     "coreItems": [
       "칠흑의 양날 도끼",
@@ -14846,7 +14846,7 @@
     "keystoneRune": "감전",
     "runeTree": "지배 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "존야의 모래시계",
       "모렐로노미콘"
     ],
@@ -14881,8 +14881,8 @@
   {
     "enemyId": "udyr",
     "counterId": "quinn",
-    "keystoneRune": "난입",
-    "runeTree": "마법 · 정밀 (침착 / 민첩함)",
+    "keystoneRune": "신비로운 유성",
+    "runeTree": "마법 · 정밀 (침착 / 전설: 민첩함)",
     "coreItems": [
       "요우무의 유령검",
       "징수의 총",
@@ -14919,8 +14919,8 @@
   {
     "enemyId": "urgot",
     "counterId": "quinn",
-    "keystoneRune": "난입",
-    "runeTree": "마법 · 정밀 (침착 / 민첩함)",
+    "keystoneRune": "신비로운 유성",
+    "runeTree": "마법 · 정밀 (침착 / 전설: 민첩함)",
     "coreItems": [
       "요우무의 유령검",
       "징수의 총",
@@ -14995,7 +14995,7 @@
   {
     "enemyId": "vayne",
     "counterId": "missfortune",
-    "keystoneRune": "폭풍의 결집",
+    "keystoneRune": "정복자",
     "runeTree": "정밀 · 마법 (절대 집중 / 폭풍의 결집)",
     "coreItems": [
       "피바라기",
@@ -15036,7 +15036,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감 (비스킷 배달 / 우주적 통찰력)",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "라일라이의 수정홀",
       "라바돈의 죽음모자"
     ],
@@ -15071,7 +15071,7 @@
   {
     "enemyId": "velkoz",
     "counterId": "blitzcrank",
-    "keystoneRune": "결의",
+    "keystoneRune": "여진",
     "runeTree": "결의 · 영감 (뼈 방패 / 과잉성장)",
     "coreItems": [
       "강철의 솔라리 펜던트",
@@ -15150,7 +15150,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -15169,7 +15169,7 @@
     "keystoneRune": "여진",
     "runeTree": "결의 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "공허의 광휘",
+      "공허한 광휘",
       "존야의 모래시계",
       "워모그의 갑옷"
     ],
@@ -15242,7 +15242,7 @@
   {
     "enemyId": "warwick",
     "counterId": "kindred",
-    "keystoneRune": "정밀",
+    "keystoneRune": "집중 공격",
     "runeTree": "정밀 · 지배 (돌발 일격 / 보물 사냥꾼)",
     "coreItems": [
       "칠흑의 양날 도끼",
@@ -15321,7 +15321,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -15470,8 +15470,8 @@
   {
     "enemyId": "zac",
     "counterId": "maokai",
-    "keystoneRune": "난입",
-    "runeTree": "난폭함 · 마법 (마법의 신발 / 우주적 통찰력)",
+    "keystoneRune": "정복자",
+    "runeTree": "정밀 · 마법 (마법의 신발 / 우주적 통찰력)",
     "coreItems": [
       "리안드리의 고통",
       "강철의 솔라리 펜던트",
@@ -15587,7 +15587,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -15644,7 +15644,7 @@
     "keystoneRune": "여진",
     "runeTree": "결의 · 마법 (마나순환 팔찌 / 깨달음)",
     "coreItems": [
-      "공허의 광휘",
+      "공허한 광휘",
       "존야의 모래시계",
       "워모그의 갑옷"
     ],
@@ -15663,7 +15663,7 @@
     "keystoneRune": "신비로운 유성",
     "runeTree": "마법 · 영감",
     "coreItems": [
-      "루덴의 동반자",
+      "루덴의 메아리",
       "그림자불꽃",
       "라바돈의 죽음모자"
     ],
@@ -15680,7 +15680,7 @@
     "enemyId": "zoe",
     "counterId": "katarina",
     "keystoneRune": "감전",
-    "runeTree": "지배 · 결의 (충격과 일격 / 과잉성장)",
+    "runeTree": "지배 · 결의 (돌발 일격 / 과잉성장)",
     "coreItems": [
       "내셔의 이빨",
       "그림자불꽃",
